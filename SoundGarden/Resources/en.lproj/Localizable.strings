@@ -1,0 +1,43 @@
+/* Flower species — accessibility labels only. No visible text. */
+"species.bellflower" = "Bellflower";
+"species.camellia" = "Camellia";
+"species.dandelion" = "Dandelion";
+"species.reed" = "Reed";
+"species.primrose" = "Primrose";
+"species.lotus" = "Lotus";
+"species.plum" = "Plum Blossom";
+"species.wisteria" = "Wisteria";
+"species.chrysanthemum" = "Chrysanthemum";
+"species.iris" = "Iris";
+"species.osmanthus" = "Osmanthus";
+"species.peony" = "Peony";
+
+/* Gardens */
+"garden.untitled" = "Untitled Garden";
+"garden.example" = "First Light";
+"garden.back" = "Back to gardens";
+"garden.rename" = "Rename this garden";
+
+/* The list */
+"list.empty" = "Nothing is planted yet.";
+"list.new" = "New garden";
+"list.play" = "Play";
+"list.stop" = "Stop";
+"list.flowers" = "Flowers";
+"list.deleted" = "Garden removed";
+"list.undo" = "Undo";
+
+/* Listen Mode */
+"listen.enter" = "Listen";
+"listen.exit" = "Tap anywhere to return";
+
+/* Styles — spoken by VoiceOver only; nothing here is drawn as text */
+"style.choose" = "Choose a style";
+"style.night" = "Night";
+"style.inkWash" = "Ink wash";
+"style.woodblock" = "Woodblock";
+"style.cartoon" = "Cartoon";
+"style.cyanotype" = "Cyanotype";
+
+/* Opening */
+"opening.skip" = "Skip";

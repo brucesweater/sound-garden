@@ -1,0 +1,43 @@
+/* 花的品种——仅用于辅助功能标签，界面上不显示文字 */
+"species.bellflower" = "铃兰";
+"species.camellia" = "山茶";
+"species.dandelion" = "蒲公英";
+"species.reed" = "芦苇";
+"species.primrose" = "月见草";
+"species.lotus" = "莲";
+"species.plum" = "梅";
+"species.wisteria" = "紫藤";
+"species.chrysanthemum" = "菊";
+"species.iris" = "鸢尾";
+"species.osmanthus" = "桂花";
+"species.peony" = "牡丹";
+
+/* 花园 */
+"garden.untitled" = "未命名花园";
+"garden.example" = "初光";
+"garden.back" = "返回花园列表";
+"garden.rename" = "重命名这座花园";
+
+/* 列表 */
+"list.empty" = "还什么都没有种下。";
+"list.new" = "新建花园";
+"list.play" = "播放";
+"list.stop" = "停止";
+"list.flowers" = "花朵";
+"list.deleted" = "花园已删除";
+"list.undo" = "撤销";
+
+/* 聆听模式 */
+"listen.enter" = "聆听";
+"listen.exit" = "轻点任意处返回";
+
+/* 画风——仅由旁白朗读，界面上不显示文字 */
+"style.choose" = "选择画风";
+"style.night" = "夜";
+"style.inkWash" = "水墨";
+"style.woodblock" = "浮世绘";
+"style.cartoon" = "卡通";
+"style.cyanotype" = "蓝晒";
+
+/* 开场 */
+"opening.skip" = "跳过";
